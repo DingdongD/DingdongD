@@ -1,9 +1,9 @@
 <a href="https://dingdongd.github.io/"><img src="./trainer.webp" width="100%" alt="Xuliang Yu, Ph.D. student at Zhejiang University. Explore the interactive pixel town."></a>
 
 <p align="center">
-  <a href="https://dingdongd.github.io/"><b>Town map</b></a> &nbsp; · &nbsp;
-  <a href="https://dingdongd.github.io/#publications"><b>Publications</b></a> &nbsp; · &nbsp;
-  <a href="https://dingdongd.github.io/hilbertflow.html"><b>3D demo</b></a> &nbsp; · &nbsp;
+  <a href="https://dingdongd.github.io/"><b>Town</b></a> ·
+  <a href="https://dingdongd.github.io/#publications"><b>Papers</b></a> ·
+  <a href="https://dingdongd.github.io/hilbertflow.html"><b>3D demo</b></a> ·
   <a href="https://dingdongd.github.io/YuXuliang_CV_EN.pdf"><b>CV</b></a>
 </p>
 
@@ -23,7 +23,7 @@ Pick a Pokémon to open its repository.
   <a href="https://github.com/DingdongD/RadarConfigure"><img src="./magnemite.png" width="32%" alt="Magnemite · RadarConfigure" title="Magnemite · Radar configuration guide"></a>
 </p>
 
-<img src="./adventure.svg" width="100%" alt="Adventure Index. Each public calendar contribution earns one XP. The map shows the last year of GitHub activity.">
+<img src="./adventure.svg?v=2" width="100%" alt="Adventure Index. Each public calendar contribution earns one XP. The map shows the last year of GitHub activity.">
 
 <details>
 <summary>How does the Adventure Index work?</summary>
