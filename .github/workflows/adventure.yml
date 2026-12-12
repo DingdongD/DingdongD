@@ -1,0 +1,32 @@
+name: Refresh Adventure Index
+on:
+  schedule:
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'adventure.py'
+      - '.github/workflows/adventure.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adventure-index
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Read the public calendar
+        run: python3 adventure.py
+      - name: Publish the updated map
+        run: |
+          git diff --quiet -- adventure.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- adventure.svg
+          git commit -m "Refresh public Adventure Index"
+          git push
