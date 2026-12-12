@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1020" height="300" viewBox="0 0 1020 300" role="img">
-<title>Adventure Index — 1,450 XP over 87 active days, through 2026-12-12</title>
+<title>Adventure Index — 1,451 XP over 87 active days, through 2026-12-12</title>
 <rect width="1020" height="300" rx="16" fill="#102b38"/>
 <rect x="5" y="5" width="1010" height="290" rx="12" fill="none" stroke="#467078" stroke-width="2"/>
 <g font-family="Times New Roman, Liberation Serif, serif" fill="#fffbea">
@@ -9,8 +9,8 @@
 <text x="561" y="52" font-size="26" text-anchor="end" fill="#b9e2dd">87 active days</text>
 <text x="599" y="51" font-size="24" fill="#94e9ba" font-weight="bold">Lv. 15</text>
 <rect x="685" y="34" width="135" height="16" fill="#345963" rx="3"/>
-<rect x="685" y="34" width="67.5" height="16" fill="#ffcd46" rx="3"/>
-<text x="991" y="54" font-size="33" font-weight="bold" fill="#ffdb6b" text-anchor="end">1,450 XP</text>
+<rect x="685" y="34" width="68.9" height="16" fill="#ffcd46" rx="3"/>
+<text x="991" y="54" font-size="33" font-weight="bold" fill="#ffdb6b" text-anchor="end">1,451 XP</text>
 <g fill="#b9d6d7" font-size="18">
 <text x="124" y="99">Jan</text>
 <text x="211" y="99">Feb</text>
@@ -882,7 +882,7 @@
 </g>
 <g transform="translate(975 200)"><title>2026-12-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(975 218)"><title>2026-12-12 · 11 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(975 218)"><title>2026-12-12 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
 </g>
