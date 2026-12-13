@@ -1,892 +1,881 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1020" height="300" viewBox="0 0 1020 300" role="img">
-<title>Adventure Index — 1,451 XP over 87 active days, through 2026-12-12</title>
+<title>Adventure Index — 1,454 XP over 88 active days, through 2026-12-13</title>
 <rect width="1020" height="300" rx="16" fill="#102b38"/>
 <rect x="5" y="5" width="1010" height="290" rx="12" fill="none" stroke="#467078" stroke-width="2"/>
 <g font-family="Times New Roman, Liberation Serif, serif" fill="#fffbea">
 <path fill="#ffca44" d="M38 22h9v9h10v7h8v8h-9v16h-8v-6H37v6h-8V46h-9v-8h8v-7h10z"/>
 <path fill="#fff2a2" d="M38 24h6v14H30v-5h8z"/>
 <text x="79" y="54" font-size="37" font-weight="bold">Adventure Index</text>
-<text x="561" y="52" font-size="26" text-anchor="end" fill="#b9e2dd">87 active days</text>
+<text x="561" y="52" font-size="26" text-anchor="end" fill="#b9e2dd">88 active days</text>
 <text x="599" y="51" font-size="24" fill="#94e9ba" font-weight="bold">Lv. 15</text>
 <rect x="685" y="34" width="135" height="16" fill="#345963" rx="3"/>
-<rect x="685" y="34" width="68.9" height="16" fill="#ffcd46" rx="3"/>
-<text x="991" y="54" font-size="33" font-weight="bold" fill="#ffdb6b" text-anchor="end">1,451 XP</text>
+<rect x="685" y="34" width="72.9" height="16" fill="#ffcd46" rx="3"/>
+<text x="991" y="54" font-size="33" font-weight="bold" fill="#ffdb6b" text-anchor="end">1,454 XP</text>
 <g fill="#b9d6d7" font-size="18">
-<text x="124" y="99">Jan</text>
-<text x="211" y="99">Feb</text>
-<text x="280" y="99">Mar</text>
-<text x="350" y="99">Apr</text>
-<text x="419" y="99">May</text>
-<text x="506" y="99">Jun</text>
-<text x="575" y="99">Jul</text>
-<text x="645" y="99">Aug</text>
-<text x="732" y="99">Sep</text>
-<text x="801" y="99">Oct</text>
-<text x="888" y="99">Nov</text>
-<text x="958" y="99">Dec</text>
+<text x="106" y="99">Jan</text>
+<text x="193" y="99">Feb</text>
+<text x="263" y="99">Mar</text>
+<text x="332" y="99">Apr</text>
+<text x="402" y="99">May</text>
+<text x="489" y="99">Jun</text>
+<text x="558" y="99">Jul</text>
+<text x="628" y="99">Aug</text>
+<text x="714" y="99">Sep</text>
+<text x="784" y="99">Oct</text>
+<text x="871" y="99">Nov</text>
+<text x="940" y="99">Dec</text>
 <text x="24" y="142">Mon</text>
 <text x="24" y="178">Wed</text>
 <text x="24" y="214">Fri</text>
 </g><g shape-rendering="crispEdges">
-<g transform="translate(72 110)"><title>2025-12-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(72 110)"><title>2025-12-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(72 128)"><title>2025-12-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(72 128)"><title>2025-12-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(72 146)"><title>2025-12-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(72 146)"><title>2025-12-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(72 164)"><title>2025-12-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(72 164)"><title>2025-12-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(72 182)"><title>2025-12-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(72 182)"><title>2025-12-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(72 200)"><title>2025-12-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(72 200)"><title>2025-12-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(72 218)"><title>2025-12-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(72 218)"><title>2025-12-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(89 110)"><title>2025-12-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(89 110)"><title>2025-12-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(89 128)"><title>2025-12-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(89 128)"><title>2025-12-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(89 146)"><title>2025-12-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(89 146)"><title>2025-12-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(89 164)"><title>2025-12-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(89 182)"><title>2025-12-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(89 200)"><title>2025-12-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(89 218)"><title>2025-12-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(106 110)"><title>2025-12-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(106 128)"><title>2025-12-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(106 146)"><title>2025-12-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(106 164)"><title>2025-12-24 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(89 164)"><title>2025-12-24 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(106 182)"><title>2025-12-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(89 182)"><title>2025-12-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(106 200)"><title>2025-12-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(89 200)"><title>2025-12-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(106 218)"><title>2025-12-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(89 218)"><title>2025-12-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(124 110)"><title>2025-12-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(106 110)"><title>2025-12-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(124 128)"><title>2025-12-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(106 128)"><title>2025-12-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(124 146)"><title>2025-12-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(106 146)"><title>2025-12-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(124 164)"><title>2025-12-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(106 164)"><title>2025-12-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(124 182)"><title>2026-01-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(106 182)"><title>2026-01-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(124 200)"><title>2026-01-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(106 200)"><title>2026-01-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(124 218)"><title>2026-01-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(106 218)"><title>2026-01-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(141 110)"><title>2026-01-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(124 110)"><title>2026-01-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(141 128)"><title>2026-01-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(124 128)"><title>2026-01-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(141 146)"><title>2026-01-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(124 146)"><title>2026-01-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(141 164)"><title>2026-01-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(124 164)"><title>2026-01-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(141 182)"><title>2026-01-08 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(124 182)"><title>2026-01-08 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(141 200)"><title>2026-01-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(124 200)"><title>2026-01-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(141 218)"><title>2026-01-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(124 218)"><title>2026-01-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(158 110)"><title>2026-01-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(141 110)"><title>2026-01-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(158 128)"><title>2026-01-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(141 128)"><title>2026-01-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(158 146)"><title>2026-01-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(141 146)"><title>2026-01-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(158 164)"><title>2026-01-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(141 164)"><title>2026-01-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(158 182)"><title>2026-01-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(141 182)"><title>2026-01-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(158 200)"><title>2026-01-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(141 200)"><title>2026-01-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(158 218)"><title>2026-01-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(141 218)"><title>2026-01-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(176 110)"><title>2026-01-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(158 110)"><title>2026-01-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(176 128)"><title>2026-01-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(158 128)"><title>2026-01-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(176 146)"><title>2026-01-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(158 146)"><title>2026-01-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(176 164)"><title>2026-01-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(158 164)"><title>2026-01-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(176 182)"><title>2026-01-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(158 182)"><title>2026-01-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(176 200)"><title>2026-01-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(158 200)"><title>2026-01-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(176 218)"><title>2026-01-24 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(158 218)"><title>2026-01-24 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(193 110)"><title>2026-01-25 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(176 110)"><title>2026-01-25 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(193 128)"><title>2026-01-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(176 128)"><title>2026-01-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(193 146)"><title>2026-01-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(176 146)"><title>2026-01-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(193 164)"><title>2026-01-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(176 164)"><title>2026-01-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(193 182)"><title>2026-01-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(176 182)"><title>2026-01-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(193 200)"><title>2026-01-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(176 200)"><title>2026-01-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(193 218)"><title>2026-01-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(176 218)"><title>2026-01-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(211 110)"><title>2026-02-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(193 110)"><title>2026-02-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(211 128)"><title>2026-02-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(193 128)"><title>2026-02-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(211 146)"><title>2026-02-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(193 146)"><title>2026-02-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(211 164)"><title>2026-02-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(193 164)"><title>2026-02-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(211 182)"><title>2026-02-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(193 182)"><title>2026-02-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(211 200)"><title>2026-02-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(193 200)"><title>2026-02-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(211 218)"><title>2026-02-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(193 218)"><title>2026-02-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(228 110)"><title>2026-02-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(211 110)"><title>2026-02-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(228 128)"><title>2026-02-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(211 128)"><title>2026-02-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(228 146)"><title>2026-02-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(211 146)"><title>2026-02-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(228 164)"><title>2026-02-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(211 164)"><title>2026-02-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(228 182)"><title>2026-02-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(211 182)"><title>2026-02-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(228 200)"><title>2026-02-13 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(211 200)"><title>2026-02-13 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(228 218)"><title>2026-02-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(211 218)"><title>2026-02-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(245 110)"><title>2026-02-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(228 110)"><title>2026-02-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(245 128)"><title>2026-02-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(228 128)"><title>2026-02-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(245 146)"><title>2026-02-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(228 146)"><title>2026-02-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(245 164)"><title>2026-02-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(228 164)"><title>2026-02-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(245 182)"><title>2026-02-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(228 182)"><title>2026-02-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(245 200)"><title>2026-02-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(228 200)"><title>2026-02-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(245 218)"><title>2026-02-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(228 218)"><title>2026-02-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(263 110)"><title>2026-02-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(245 110)"><title>2026-02-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(263 128)"><title>2026-02-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(245 128)"><title>2026-02-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(263 146)"><title>2026-02-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(245 146)"><title>2026-02-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(263 164)"><title>2026-02-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(245 164)"><title>2026-02-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(263 182)"><title>2026-02-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(245 182)"><title>2026-02-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(263 200)"><title>2026-02-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(245 200)"><title>2026-02-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(263 218)"><title>2026-02-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(245 218)"><title>2026-02-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(280 110)"><title>2026-03-01 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(263 110)"><title>2026-03-01 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(280 128)"><title>2026-03-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(263 128)"><title>2026-03-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(280 146)"><title>2026-03-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(263 146)"><title>2026-03-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(280 164)"><title>2026-03-04 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(263 164)"><title>2026-03-04 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(280 182)"><title>2026-03-05 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(263 182)"><title>2026-03-05 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(280 200)"><title>2026-03-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(263 200)"><title>2026-03-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(280 218)"><title>2026-03-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(263 218)"><title>2026-03-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(297 110)"><title>2026-03-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(280 110)"><title>2026-03-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(297 128)"><title>2026-03-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(280 128)"><title>2026-03-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(297 146)"><title>2026-03-10 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(280 146)"><title>2026-03-10 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(297 164)"><title>2026-03-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(280 164)"><title>2026-03-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(297 182)"><title>2026-03-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(280 182)"><title>2026-03-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(297 200)"><title>2026-03-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(280 200)"><title>2026-03-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(297 218)"><title>2026-03-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(280 218)"><title>2026-03-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(315 110)"><title>2026-03-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(297 110)"><title>2026-03-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(315 128)"><title>2026-03-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(297 128)"><title>2026-03-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(315 146)"><title>2026-03-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(297 146)"><title>2026-03-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(315 164)"><title>2026-03-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(297 164)"><title>2026-03-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(315 182)"><title>2026-03-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(297 182)"><title>2026-03-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(315 200)"><title>2026-03-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(297 200)"><title>2026-03-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(315 218)"><title>2026-03-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(297 218)"><title>2026-03-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(332 110)"><title>2026-03-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(315 110)"><title>2026-03-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(332 128)"><title>2026-03-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(315 128)"><title>2026-03-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(332 146)"><title>2026-03-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(315 146)"><title>2026-03-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(332 164)"><title>2026-03-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(315 164)"><title>2026-03-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(332 182)"><title>2026-03-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(315 182)"><title>2026-03-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(332 200)"><title>2026-03-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(315 200)"><title>2026-03-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(332 218)"><title>2026-03-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(315 218)"><title>2026-03-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(350 110)"><title>2026-03-29 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(332 110)"><title>2026-03-29 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(350 128)"><title>2026-03-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(332 128)"><title>2026-03-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(350 146)"><title>2026-03-31 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(332 146)"><title>2026-03-31 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(350 164)"><title>2026-04-01 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(332 164)"><title>2026-04-01 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(350 182)"><title>2026-04-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(332 182)"><title>2026-04-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(350 200)"><title>2026-04-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(332 200)"><title>2026-04-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(350 218)"><title>2026-04-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(332 218)"><title>2026-04-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(367 110)"><title>2026-04-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(350 110)"><title>2026-04-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(367 128)"><title>2026-04-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(350 128)"><title>2026-04-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(367 146)"><title>2026-04-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(350 146)"><title>2026-04-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(367 164)"><title>2026-04-08 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(350 164)"><title>2026-04-08 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(367 182)"><title>2026-04-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(350 182)"><title>2026-04-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(367 200)"><title>2026-04-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(350 200)"><title>2026-04-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(367 218)"><title>2026-04-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(350 218)"><title>2026-04-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(384 110)"><title>2026-04-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(367 110)"><title>2026-04-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(384 128)"><title>2026-04-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(367 128)"><title>2026-04-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(384 146)"><title>2026-04-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(367 146)"><title>2026-04-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(384 164)"><title>2026-04-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(367 164)"><title>2026-04-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(384 182)"><title>2026-04-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(367 182)"><title>2026-04-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(384 200)"><title>2026-04-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(367 200)"><title>2026-04-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(384 218)"><title>2026-04-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(367 218)"><title>2026-04-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(402 110)"><title>2026-04-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(384 110)"><title>2026-04-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(402 128)"><title>2026-04-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(384 128)"><title>2026-04-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(402 146)"><title>2026-04-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(384 146)"><title>2026-04-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(402 164)"><title>2026-04-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(384 164)"><title>2026-04-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(402 182)"><title>2026-04-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(384 182)"><title>2026-04-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(402 200)"><title>2026-04-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(384 200)"><title>2026-04-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(402 218)"><title>2026-04-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(384 218)"><title>2026-04-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(419 110)"><title>2026-04-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(402 110)"><title>2026-04-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(419 128)"><title>2026-04-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(402 128)"><title>2026-04-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(419 146)"><title>2026-04-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(402 146)"><title>2026-04-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(419 164)"><title>2026-04-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(402 164)"><title>2026-04-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(419 182)"><title>2026-04-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(402 182)"><title>2026-04-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(419 200)"><title>2026-05-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(402 200)"><title>2026-05-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(419 218)"><title>2026-05-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(402 218)"><title>2026-05-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(436 110)"><title>2026-05-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(419 110)"><title>2026-05-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(436 128)"><title>2026-05-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(419 128)"><title>2026-05-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(436 146)"><title>2026-05-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(419 146)"><title>2026-05-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(436 164)"><title>2026-05-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(419 164)"><title>2026-05-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(436 182)"><title>2026-05-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(419 182)"><title>2026-05-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(436 200)"><title>2026-05-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(419 200)"><title>2026-05-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(436 218)"><title>2026-05-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(419 218)"><title>2026-05-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(454 110)"><title>2026-05-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(436 110)"><title>2026-05-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(454 128)"><title>2026-05-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(436 128)"><title>2026-05-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(454 146)"><title>2026-05-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(436 146)"><title>2026-05-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(454 164)"><title>2026-05-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(436 164)"><title>2026-05-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(454 182)"><title>2026-05-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(436 182)"><title>2026-05-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(454 200)"><title>2026-05-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(436 200)"><title>2026-05-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(454 218)"><title>2026-05-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(436 218)"><title>2026-05-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(471 110)"><title>2026-05-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(454 110)"><title>2026-05-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(471 128)"><title>2026-05-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(454 128)"><title>2026-05-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(471 146)"><title>2026-05-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(454 146)"><title>2026-05-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(471 164)"><title>2026-05-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(454 164)"><title>2026-05-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(471 182)"><title>2026-05-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(454 182)"><title>2026-05-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(471 200)"><title>2026-05-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(454 200)"><title>2026-05-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(471 218)"><title>2026-05-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(454 218)"><title>2026-05-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(489 110)"><title>2026-05-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(471 110)"><title>2026-05-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(489 128)"><title>2026-05-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(471 128)"><title>2026-05-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(489 146)"><title>2026-05-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(471 146)"><title>2026-05-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(489 164)"><title>2026-05-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(471 164)"><title>2026-05-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(489 182)"><title>2026-05-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(471 182)"><title>2026-05-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(489 200)"><title>2026-05-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(471 200)"><title>2026-05-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(489 218)"><title>2026-05-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(471 218)"><title>2026-05-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(506 110)"><title>2026-05-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(489 110)"><title>2026-05-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(506 128)"><title>2026-06-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(489 128)"><title>2026-06-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(506 146)"><title>2026-06-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(489 146)"><title>2026-06-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(506 164)"><title>2026-06-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(489 164)"><title>2026-06-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(506 182)"><title>2026-06-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(489 182)"><title>2026-06-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(506 200)"><title>2026-06-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(489 200)"><title>2026-06-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(506 218)"><title>2026-06-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(489 218)"><title>2026-06-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(523 110)"><title>2026-06-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(506 110)"><title>2026-06-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(523 128)"><title>2026-06-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(506 128)"><title>2026-06-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(523 146)"><title>2026-06-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(506 146)"><title>2026-06-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(523 164)"><title>2026-06-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(506 164)"><title>2026-06-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(523 182)"><title>2026-06-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(506 182)"><title>2026-06-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(523 200)"><title>2026-06-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(506 200)"><title>2026-06-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(523 218)"><title>2026-06-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(506 218)"><title>2026-06-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(541 110)"><title>2026-06-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(523 110)"><title>2026-06-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(541 128)"><title>2026-06-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(523 128)"><title>2026-06-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(541 146)"><title>2026-06-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(523 146)"><title>2026-06-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(541 164)"><title>2026-06-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(523 164)"><title>2026-06-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(541 182)"><title>2026-06-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(523 182)"><title>2026-06-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(541 200)"><title>2026-06-19 · 5 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(523 200)"><title>2026-06-19 · 5 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(541 218)"><title>2026-06-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(523 218)"><title>2026-06-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(558 110)"><title>2026-06-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(541 110)"><title>2026-06-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(558 128)"><title>2026-06-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(541 128)"><title>2026-06-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(558 146)"><title>2026-06-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(541 146)"><title>2026-06-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(558 164)"><title>2026-06-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(541 164)"><title>2026-06-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(558 182)"><title>2026-06-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(541 182)"><title>2026-06-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(558 200)"><title>2026-06-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(541 200)"><title>2026-06-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(558 218)"><title>2026-06-27 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(541 218)"><title>2026-06-27 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(575 110)"><title>2026-06-28 · 3 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(558 110)"><title>2026-06-28 · 3 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(575 128)"><title>2026-06-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(558 128)"><title>2026-06-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(575 146)"><title>2026-06-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(558 146)"><title>2026-06-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(575 164)"><title>2026-07-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(558 164)"><title>2026-07-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(575 182)"><title>2026-07-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(558 182)"><title>2026-07-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(575 200)"><title>2026-07-03 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(558 200)"><title>2026-07-03 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(575 218)"><title>2026-07-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(558 218)"><title>2026-07-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(593 110)"><title>2026-07-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(575 110)"><title>2026-07-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(593 128)"><title>2026-07-06 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(575 128)"><title>2026-07-06 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(593 146)"><title>2026-07-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(575 146)"><title>2026-07-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(593 164)"><title>2026-07-08 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(575 164)"><title>2026-07-08 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(593 182)"><title>2026-07-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(575 182)"><title>2026-07-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(593 200)"><title>2026-07-10 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(575 200)"><title>2026-07-10 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(593 218)"><title>2026-07-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(575 218)"><title>2026-07-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(610 110)"><title>2026-07-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(593 110)"><title>2026-07-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(610 128)"><title>2026-07-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(593 128)"><title>2026-07-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(610 146)"><title>2026-07-14 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(593 146)"><title>2026-07-14 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(610 164)"><title>2026-07-15 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(593 164)"><title>2026-07-15 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(610 182)"><title>2026-07-16 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(593 182)"><title>2026-07-16 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(610 200)"><title>2026-07-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(593 200)"><title>2026-07-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(610 218)"><title>2026-07-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(593 218)"><title>2026-07-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(628 110)"><title>2026-07-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(610 110)"><title>2026-07-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(628 128)"><title>2026-07-20 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(610 128)"><title>2026-07-20 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(628 146)"><title>2026-07-21 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(610 146)"><title>2026-07-21 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(628 164)"><title>2026-07-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(610 164)"><title>2026-07-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(628 182)"><title>2026-07-23 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(610 182)"><title>2026-07-23 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(628 200)"><title>2026-07-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(610 200)"><title>2026-07-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(628 218)"><title>2026-07-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(610 218)"><title>2026-07-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(645 110)"><title>2026-07-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(628 110)"><title>2026-07-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(645 128)"><title>2026-07-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(628 128)"><title>2026-07-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(645 146)"><title>2026-07-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(628 146)"><title>2026-07-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(645 164)"><title>2026-07-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(628 164)"><title>2026-07-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(645 182)"><title>2026-07-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(628 182)"><title>2026-07-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(645 200)"><title>2026-07-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(628 200)"><title>2026-07-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(645 218)"><title>2026-08-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(628 218)"><title>2026-08-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(662 110)"><title>2026-08-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(645 110)"><title>2026-08-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(662 128)"><title>2026-08-03 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(645 128)"><title>2026-08-03 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(662 146)"><title>2026-08-04 · 123 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(645 146)"><title>2026-08-04 · 123 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(662 164)"><title>2026-08-05 · 68 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(645 164)"><title>2026-08-05 · 68 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(662 182)"><title>2026-08-06 · 39 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
+<g transform="translate(645 182)"><title>2026-08-06 · 39 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(662 200)"><title>2026-08-07 · 65 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(645 200)"><title>2026-08-07 · 65 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(662 218)"><title>2026-08-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(645 218)"><title>2026-08-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(680 110)"><title>2026-08-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(662 110)"><title>2026-08-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(680 128)"><title>2026-08-10 · 52 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(662 128)"><title>2026-08-10 · 52 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(680 146)"><title>2026-08-11 · 42 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
+<g transform="translate(662 146)"><title>2026-08-11 · 42 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(680 164)"><title>2026-08-12 · 39 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
+<g transform="translate(662 164)"><title>2026-08-12 · 39 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(680 182)"><title>2026-08-13 · 52 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(662 182)"><title>2026-08-13 · 52 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(680 200)"><title>2026-08-14 · 53 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(662 200)"><title>2026-08-14 · 53 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(680 218)"><title>2026-08-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(662 218)"><title>2026-08-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(697 110)"><title>2026-08-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(680 110)"><title>2026-08-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(697 128)"><title>2026-08-17 · 65 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(680 128)"><title>2026-08-17 · 65 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(697 146)"><title>2026-08-18 · 56 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(680 146)"><title>2026-08-18 · 56 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(697 164)"><title>2026-08-19 · 20 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(680 164)"><title>2026-08-19 · 20 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(697 182)"><title>2026-08-20 · 9 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(680 182)"><title>2026-08-20 · 9 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(697 200)"><title>2026-08-21 · 14 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(680 200)"><title>2026-08-21 · 14 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(697 218)"><title>2026-08-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(680 218)"><title>2026-08-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(714 110)"><title>2026-08-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(697 110)"><title>2026-08-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(714 128)"><title>2026-08-24 · 41 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-<path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
-</g>
-<g transform="translate(714 146)"><title>2026-08-25 · 40 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
+<g transform="translate(697 128)"><title>2026-08-24 · 41 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(714 164)"><title>2026-08-26 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-</g>
-<g transform="translate(714 182)"><title>2026-08-27 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-</g>
-<g transform="translate(714 200)"><title>2026-08-28 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-</g>
-<g transform="translate(714 218)"><title>2026-08-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(732 110)"><title>2026-08-30 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-</g>
-<g transform="translate(732 128)"><title>2026-08-31 · 17 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(697 146)"><title>2026-08-25 · 40 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(732 146)"><title>2026-09-01 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(697 164)"><title>2026-08-26 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(732 164)"><title>2026-09-02 · 49 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
+<g transform="translate(697 182)"><title>2026-08-27 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+</g>
+<g transform="translate(697 200)"><title>2026-08-28 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+</g>
+<g transform="translate(697 218)"><title>2026-08-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+</g>
+<g transform="translate(714 110)"><title>2026-08-30 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+</g>
+<g transform="translate(714 128)"><title>2026-08-31 · 17 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(732 182)"><title>2026-09-03 · 48 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
+<g transform="translate(714 146)"><title>2026-09-01 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+</g>
+<g transform="translate(714 164)"><title>2026-09-02 · 49 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(732 200)"><title>2026-09-04 · 11 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(714 182)"><title>2026-09-03 · 48 XP</title><rect width="15" height="15" rx="2" fill="#baed65"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+<path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
+</g>
+<g transform="translate(714 200)"><title>2026-09-04 · 11 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(732 218)"><title>2026-09-05 · 5 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(714 218)"><title>2026-09-05 · 5 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(749 110)"><title>2026-09-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(732 110)"><title>2026-09-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(749 128)"><title>2026-09-07 · 52 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(732 128)"><title>2026-09-07 · 52 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(749 146)"><title>2026-09-08 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(732 146)"><title>2026-09-08 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(749 164)"><title>2026-09-09 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(732 164)"><title>2026-09-09 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(749 182)"><title>2026-09-10 · 6 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(732 182)"><title>2026-09-10 · 6 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(749 200)"><title>2026-09-11 · 9 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(732 200)"><title>2026-09-11 · 9 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(749 218)"><title>2026-09-12 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(732 218)"><title>2026-09-12 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(767 110)"><title>2026-09-13 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(749 110)"><title>2026-09-13 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(767 128)"><title>2026-09-14 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(749 128)"><title>2026-09-14 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(767 146)"><title>2026-09-15 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(749 146)"><title>2026-09-15 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(767 164)"><title>2026-09-16 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(749 164)"><title>2026-09-16 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(767 182)"><title>2026-09-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(749 182)"><title>2026-09-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(767 200)"><title>2026-09-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(749 200)"><title>2026-09-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(767 218)"><title>2026-09-19 · 9 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(749 218)"><title>2026-09-19 · 9 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(784 110)"><title>2026-09-20 · 20 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-<path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
-</g>
-<g transform="translate(784 128)"><title>2026-09-21 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-</g>
-<g transform="translate(784 146)"><title>2026-09-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(784 164)"><title>2026-09-23 · 5 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-</g>
-<g transform="translate(784 182)"><title>2026-09-24 · 8 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
-<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
-</g>
-<g transform="translate(784 200)"><title>2026-09-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(784 218)"><title>2026-09-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(801 110)"><title>2026-09-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
-</g>
-<g transform="translate(801 128)"><title>2026-09-28 · 18 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(767 110)"><title>2026-09-20 · 20 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(801 146)"><title>2026-09-29 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(767 128)"><title>2026-09-21 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(801 164)"><title>2026-09-30 · 9 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(767 146)"><title>2026-09-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+</g>
+<g transform="translate(767 164)"><title>2026-09-23 · 5 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(801 182)"><title>2026-10-01 · 68 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(767 182)"><title>2026-09-24 · 8 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+</g>
+<g transform="translate(767 200)"><title>2026-09-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+</g>
+<g transform="translate(767 218)"><title>2026-09-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+</g>
+<g transform="translate(784 110)"><title>2026-09-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+</g>
+<g transform="translate(784 128)"><title>2026-09-28 · 18 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+<path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
+</g>
+<g transform="translate(784 146)"><title>2026-09-29 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+</g>
+<g transform="translate(784 164)"><title>2026-09-30 · 9 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+</g>
+<g transform="translate(784 182)"><title>2026-10-01 · 68 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(801 200)"><title>2026-10-02 · 17 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(784 200)"><title>2026-10-02 · 17 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(801 218)"><title>2026-10-03 · 13 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(784 218)"><title>2026-10-03 · 13 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(819 110)"><title>2026-10-04 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(801 110)"><title>2026-10-04 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(819 128)"><title>2026-10-05 · 3 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(801 128)"><title>2026-10-05 · 3 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(819 146)"><title>2026-10-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(801 146)"><title>2026-10-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(819 164)"><title>2026-10-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(801 164)"><title>2026-10-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(819 182)"><title>2026-10-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(801 182)"><title>2026-10-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(819 200)"><title>2026-10-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(801 200)"><title>2026-10-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(819 218)"><title>2026-10-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(801 218)"><title>2026-10-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(836 110)"><title>2026-10-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(819 110)"><title>2026-10-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(836 128)"><title>2026-10-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(819 128)"><title>2026-10-12 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(836 146)"><title>2026-10-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(819 146)"><title>2026-10-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(836 164)"><title>2026-10-14 · 66 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
+<g transform="translate(819 164)"><title>2026-10-14 · 66 XP</title><rect width="15" height="15" rx="2" fill="#ffd85a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#aa551c" d="M6 2h3v4h4v3H9v4H6V9H2V6h4z"/>
 </g>
-<g transform="translate(836 182)"><title>2026-10-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(819 182)"><title>2026-10-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(836 200)"><title>2026-10-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(819 200)"><title>2026-10-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(836 218)"><title>2026-10-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(819 218)"><title>2026-10-17 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(853 110)"><title>2026-10-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(836 110)"><title>2026-10-18 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(853 128)"><title>2026-10-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(836 128)"><title>2026-10-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(853 146)"><title>2026-10-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(836 146)"><title>2026-10-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(853 164)"><title>2026-10-21 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
+<g transform="translate(836 164)"><title>2026-10-21 · 19 XP</title><rect width="15" height="15" rx="2" fill="#53d5a0"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 <path fill="#19665b" d="M3 6h3v2h2V6h2V4h2v5h-2v2H8v2H6v-3H3z"/>
 </g>
-<g transform="translate(853 182)"><title>2026-10-22 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(836 182)"><title>2026-10-22 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(853 200)"><title>2026-10-23 · 3 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(836 200)"><title>2026-10-23 · 3 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(853 218)"><title>2026-10-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(836 218)"><title>2026-10-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(871 110)"><title>2026-10-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(853 110)"><title>2026-10-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(871 128)"><title>2026-10-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(853 128)"><title>2026-10-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(871 146)"><title>2026-10-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(853 146)"><title>2026-10-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(871 164)"><title>2026-10-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(853 164)"><title>2026-10-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(871 182)"><title>2026-10-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(853 182)"><title>2026-10-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(871 200)"><title>2026-10-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(853 200)"><title>2026-10-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(871 218)"><title>2026-10-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(853 218)"><title>2026-10-31 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(888 110)"><title>2026-11-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(871 110)"><title>2026-11-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(888 128)"><title>2026-11-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(871 128)"><title>2026-11-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(888 146)"><title>2026-11-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(871 146)"><title>2026-11-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(888 164)"><title>2026-11-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(871 164)"><title>2026-11-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(888 182)"><title>2026-11-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(871 182)"><title>2026-11-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(888 200)"><title>2026-11-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(871 200)"><title>2026-11-06 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(888 218)"><title>2026-11-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(871 218)"><title>2026-11-07 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(906 110)"><title>2026-11-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(888 110)"><title>2026-11-08 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(906 128)"><title>2026-11-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(888 128)"><title>2026-11-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(906 146)"><title>2026-11-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(888 146)"><title>2026-11-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(906 164)"><title>2026-11-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(888 164)"><title>2026-11-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(906 182)"><title>2026-11-12 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(888 182)"><title>2026-11-12 · 4 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(906 200)"><title>2026-11-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(888 200)"><title>2026-11-13 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(906 218)"><title>2026-11-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(888 218)"><title>2026-11-14 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(923 110)"><title>2026-11-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(906 110)"><title>2026-11-15 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(923 128)"><title>2026-11-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(906 128)"><title>2026-11-16 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(923 146)"><title>2026-11-17 · 15 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(906 146)"><title>2026-11-17 · 15 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(923 164)"><title>2026-11-18 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(906 164)"><title>2026-11-18 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(923 182)"><title>2026-11-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(906 182)"><title>2026-11-19 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(923 200)"><title>2026-11-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(906 200)"><title>2026-11-20 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(923 218)"><title>2026-11-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(906 218)"><title>2026-11-21 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(940 110)"><title>2026-11-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(923 110)"><title>2026-11-22 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(940 128)"><title>2026-11-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(923 128)"><title>2026-11-23 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(940 146)"><title>2026-11-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(923 146)"><title>2026-11-24 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(940 164)"><title>2026-11-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(923 164)"><title>2026-11-25 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(940 182)"><title>2026-11-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(923 182)"><title>2026-11-26 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(940 200)"><title>2026-11-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(923 200)"><title>2026-11-27 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(940 218)"><title>2026-11-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(923 218)"><title>2026-11-28 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(958 110)"><title>2026-11-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(940 110)"><title>2026-11-29 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(958 128)"><title>2026-11-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(940 128)"><title>2026-11-30 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(958 146)"><title>2026-12-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(940 146)"><title>2026-12-01 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(958 164)"><title>2026-12-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(940 164)"><title>2026-12-02 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(958 182)"><title>2026-12-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(940 182)"><title>2026-12-03 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(958 200)"><title>2026-12-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(940 200)"><title>2026-12-04 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(958 218)"><title>2026-12-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(940 218)"><title>2026-12-05 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(975 110)"><title>2026-12-06 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(958 110)"><title>2026-12-06 · 1 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(975 128)"><title>2026-12-07 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(958 128)"><title>2026-12-07 · 2 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(975 146)"><title>2026-12-08 · 5 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(958 146)"><title>2026-12-08 · 5 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
-<g transform="translate(975 164)"><title>2026-12-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(958 164)"><title>2026-12-09 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(975 182)"><title>2026-12-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(958 182)"><title>2026-12-10 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(975 200)"><title>2026-12-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
+<g transform="translate(958 200)"><title>2026-12-11 · 0 XP</title><rect width="15" height="15" rx="2" fill="#294c58"/>
 </g>
-<g transform="translate(975 218)"><title>2026-12-12 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<g transform="translate(958 218)"><title>2026-12-12 · 12 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
+<path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
+</g>
+<g transform="translate(975 110)"><title>2026-12-13 · 3 XP</title><rect width="15" height="15" rx="2" fill="#42969a"/>
 <path fill="#ffffff" opacity=".35" d="M2 1h11v2H2z"/>
 </g>
 </g>
-<text x="27" y="273" font-size="20" fill="#bddedc">Public calendar · 12 Dec 2026 · 1 contribution = 1 XP</text>
+<text x="27" y="273" font-size="20" fill="#bddedc">Public calendar · 13 Dec 2026 · 1 contribution = 1 XP</text>
 <text x="726" y="273" font-size="20">Less</text>
 <rect x="779" y="256" width="21" height="19" rx="3" fill="#294c58"/>
 <rect x="809" y="256" width="21" height="19" rx="3" fill="#42969a"/>
